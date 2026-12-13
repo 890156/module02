@@ -1,0 +1,70 @@
+1. SPENDING BY CATEGORY
+| Category | 3 months ago | 2 months ago | Last month | Total |
+|-----------|--------------|--------------|------------|-------|
+| Housing | 2,050.00 | 2,050.00 | 2,050.00 | 6,150.00 |
+| Food | 570.95 | 847.60 | 578.60 | 1,997.15 |
+| Transport | 224.40 | 268.80 | 224.40 | 717.60 |
+| Insurance | 134.00 | 134.00 | 134.00 | 402.00 |
+| Leisure | 46.00 | 304.00 | -0.00 | 350.00 |
+| Utilities | 95.40 | 102.10 | 88.60 | 286.10 |
+| Dining | 186.00 | -0.00 | 72.00 | 258.00 |
+| Telecom | 85.00 | 85.00 | 85.00 | 255.00 |
+| Education | -0.00 | -0.00 | 197.60 | 197.60 |
+| Subscriptions | 35.97 | 35.97 | 68.96 | 140.90 |
+| Fitness | 45.00 | 45.00 | 45.00 | 135.00 |
+| Moving | -0.00 | -0.00 | 54.90 | 54.90 |
+| Health | 23.80 | -0.00 | 15.40 | 39.20 |
+| Shopping | -0.00 | 38.90 | -0.00 | 38.90 |
+| Total | 3,496.52 | 3,911.37 | 3,614.46 | 11,022.35 |
+
+Categorization and calculation notes:
+- Only negative amount_EUR entries are treated as spending. Positive salary transfers (€2,600 and €3,400 each month) are income and are excluded.
+- Each debit is counted once as it appears in the statement, including transactions later flagged as possible duplicates. This preserves the statement reconciliation total; suspicious entries are not silently removed.
+- Food: Hyperion Supermarket and Light City Market. Housing: Vog Sphere Lettings rent. Transport: Light City parking, transport passes and fuel. Utilities: Light Power electricity.
+- Insurance: Vogon home, Towel home contents and Towel Spacecar. Telecom: Subetha broadband and Plan X2. Subscriptions: StreamGalaxy, Babel Music and Galactic Prime.
+- Leisure: cinema, holiday club and water park. Dining: restaurants. Fitness: Zaphod Fitness Club. Health: pharmacy. Education: school supplies and school canteen. Shopping: Guide Bookshop. Moving: moving boxes.
+- Reconciliation: 3,496.52 + 3,911.37 + 3,614.46 = €11,022.35. This matches the stated target of €11,022.35 exactly (to cents).
+
+2. ANOMALIES
+| Date | Label | Amount (€) | Problem |
+|------|-------|------------|---------|
+| 3 months ago, day 12 | DD STREAMGALAXY (two entries) | 12.99 each | Two identical debits on the same date. One appears to be a duplicate subscription charge; verify with the provider before requesting a refund. |
+| 2 months ago, day 12 | DD STREAMGALAXY (two entries) | 12.99 each | The same two identical charges recur on the same date, suggesting a repeated duplicate billing issue. |
+| 2 months ago, day 14 | CARD HYPERION SUPERMARKET (two entries) | 132.40 each | Two identical supermarket debits on the same date. This is the specified duplicate debit; confirm whether both were settled. |
+| Last month, day 12 | DD STREAMGALAXY | 15.99 | The price is €3.00 higher than the earlier €12.99 charge (about 23.1%). This is a price increase that should be checked against a notice or plan change. |
+| Last month, day 12 | DD STREAMGALAXY | 12.99 | A second StreamGalaxy debit remains on the same date as the €15.99 charge. It may be an additional/duplicate billing rather than a replacement charge. |
+| Every month: day 7 and day 8 | DD VOGON INSURANCE HOME (€42, day 7); DD TOWEL INSURANCE HOME CONTENTS (€38, day 8) | 42.00 and 38.00 | Two separate providers charge for home-related insurance in each statement month. This may be overlapping cover, but the labels alone do not prove duplication; compare policy documents before cancelling either. |
+| Last month, day 14 | DD GALACTIC PRIME MONTHLY SUBSCRIPTION | 29.99 | A new monthly subscription appears only in the latest statement month. Confirm who authorized it and whether it is needed. |
+
+3. SAVINGS
+| Saving | Calculation | Gain over a year (€) |
+|--------|-------------|----------------------|
+| Cancel the extra StreamGalaxy charge | €12.99 duplicate per month × 12 months | 155.88 |
+| Reduce supermarket spending by 10% | Three-month food spend €1,997.15 ÷ 3 = €665.72/month; €665.72 × 10% × 12 (using unrounded average) | 798.86 |
+| Reduce restaurant spending by 25% | Three-month dining spend €258.00 ÷ 3 = €86.00/month; €86.00 × 25% × 12 | 258.00 |
+
+4. MONTHLY BUDGET ON MAGRATHEA
+| Item | Monthly amount (€) | Comment |
+|-----------|--------------------|---------|
+| Rent | 1,650.00 | Set to the required exact rent including charges. |
+| Groceries | 665.72 | Average of the three observed months: €1,997.15 ÷ 3. Variable allowance, not a fixed bill. |
+| Electricity | 95.37 | Average of the three Light Power debits: €286.10 ÷ 3. |
+| Home contents insurance | 38.00 | Retains Towel home contents as a provisional single home policy; review the separate €42 Vogon policy for overlap before making changes. |
+| Spacecar insurance | 54.00 | Recurring Towel Spacecar debit in all three months. |
+| Telecom | 85.00 | Subetha broadband €35 + Plan X2 €50, both present each month. |
+| StreamGalaxy | 15.99 | One subscription budgeted at the latest observed higher price; remove the second charge unless provider confirms a separate service. |
+| Babel Music Family | 9.99 | Recurring in all three months. |
+| Fuel | 83.20 | Average of the three fuel debits: (€68.40 + €112.80 + €68.40) ÷ 3. |
+| Restaurants | 86.00 | Average of observed restaurant spending (€186 + €72) ÷ 3; flexible allowance. |
+| Leisure | 116.67 | Average of cinema, holiday club and water park spending (€350 ÷ 3); flexible allowance, not a fixed bill. |
+| Pharmacy / health | 13.07 | Average of observed pharmacy debits (€39.20 ÷ 3). |
+| Total | 2,913.01 | Estimated monthly budget using the listed rounded amounts. |
+
+Budget assumptions and relocation adjustments:
+- Removed Light City-specific parking (€60/month), transport pass (€96/month), Zaphod Fitness Club (€45/month), and school canteen (€110 in the latest month). No Light City gym, parking, pass or canteen cost is carried into the new budget.
+- Removed the one-off moving-box purchase (€54.90) and one-off school stationery purchase (€87.60); they are not treated as recurring monthly costs.
+- Galactic Prime (€29.99) is excluded pending confirmation because it appears in only one statement month, despite the label saying monthly subscription.
+- StreamGalaxy is budgeted once at the latest higher rate (€15.99), not twice. The extra same-day charge is treated as suspicious, not as a second service.
+- The €42 Vogon home policy is not included in the estimate to avoid budgeting two potentially overlapping home policies. This is a provisional assumption, not proof that the policies are duplicates; verify cover before cancelling. The Towel home contents (€38) and Spacecar (€54) payments are retained.
+- Groceries, electricity, fuel, restaurants, leisure and pharmacy are variable allowances based on the three-month observed average, not invented quotes for Magrathea. The statements do not provide Magrathea-specific utility or service prices.
+- The new rent is the only relocation price explicitly supplied. All other retained amounts are statement-based estimates; review them after the first month on Magrathea.

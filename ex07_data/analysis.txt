@@ -1,0 +1,45 @@
+LUMIO CLIENT DATA ANALYSIS
+
+Reporting assumptions
+- “No order since the start of last year” means the client is active and its last_order date is earlier than 7418-01-01.
+- Revenue totals use the available numeric values in revenue_last_year. Missing values are excluded, not treated as zero.
+
+1. What changed during cleaning
+- Removed duplicate records, leaving 61 client records. The duplicate IDs removed were: 1062, 1063, 1064, 1065, 1066, 1067, 1068.
+- Standardized last_order dates to YYYY-MM-DD.
+- Interpreted ambiguous slash-formatted dates using day/month order, as agreed during cleaning.
+- Standardized status values to lowercase labels (active/inactive).
+- Kept missing revenue values blank rather than inventing values or assuming they were zero.
+- Final cleaned dataset: 61 records and 7 columns.
+
+2. Active clients with no recorded order since 7418-01-01
+- Follow-up list: 10 active clients. Their last recorded order is before 7418-01-01.
+ID | Client | Planet | Last order | Revenue last year (EUR)
+1002 | Space Zenith | Betelgeuse V | 7417-03-16 | Missing
+1003 | Studio Zenith | Betelgeuse V | 7417-08-03 | Missing
+1013 | Studio Celestial | Betelgeuse V | 7417-08-23 | Missing
+1007 | Gallery Arcturus | Betelgeuse V | 7417-10-12 | 0.00
+1054 | Boutique of the North | Han Wavel | 7416-06-04 | Missing
+1053 | Workshop Eclipse | Han Wavel | 7417-01-20 | 0.00
+1023 | Counter Zenith | Ursa Minor Beta | 7417-02-17 | Missing
+1017 | Decor Nebula | Ursa Minor Beta | 7417-07-10 | Missing
+1020 | Studio Quasar | Ursa Minor Beta | 7417-11-04 | 0.00
+1022 | Space Comet | Ursa Minor Beta | 7417-11-05 | Missing
+
+Follow-up clients by planet:
+- Betelgeuse V: 4
+- Ursa Minor Beta: 4
+- Han Wavel: 2
+
+3. Recommendations for Marek
+- Prioritize reactivation outreach to the 10 active clients listed above. The largest follow-up groups are Betelgeuse V (4) and Ursa Minor Beta (4), followed by Han Wavel (2). Assign owners and track responses before the AUBE launch.
+- Protect and build on the strongest revenue markets. Santraginus V generated €246,952.27 and Vogsphere generated €243,874.30 in recorded 7418 revenue. Together they contributed €490,826.57, or 46.3% of all recorded revenue. Consider prioritizing launch outreach and customer retention in these two markets.
+- Prepare a customer-continuity plan for the move to Magrathea in five weeks. The dataset lists 6 clients on Magrathea with €105,850.48 in recorded 7418 revenue (10.0% of the known total). Confirm account ownership, delivery/logistics arrangements, and communication timing so the headquarters move does not disrupt these relationships.
+
+4. Key figures
+- Total recorded 7418 revenue: €1,059,764.79.
+- Revenue values missing: 8 of 61 records; totals and rankings exclude these missing values.
+- Top 5 clients together generated €392,945.12 (37.1% of recorded revenue).
+- Active clients: 49; inactive clients: 12.
+
+Charts are provided as PNG images in the charts/ folder.
